@@ -1,5 +1,5 @@
-Fuji 45° hyperspectral example data
-File: fuji_45.npz
+Fuji apple and kiwifruit 45° hyperspectral example data
+Files: fuji_45.npz, kiwi_45.npz
 Attribution: fruit-hsi-specular-correction contributors (2026)
 License: CC BY-NC 4.0
 https://creativecommons.org/licenses/by-nc/4.0/
